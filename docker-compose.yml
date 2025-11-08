@@ -1,0 +1,9 @@
+version: '3'
+services:
+  zaproxy:
+    image: owasp/zap2docker-stable
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./zap.yaml:/zap/zap.yaml
+      - ./reports:/zap/reports

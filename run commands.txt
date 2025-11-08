@@ -1,0 +1,3 @@
+D:
+cd DAST-Automation
+powershell -ExecutionPolicy Bypass -File run_scan.ps1

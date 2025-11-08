@@ -1,0 +1,15 @@
+env:
+  context: "Default Context"
+  target: "http://testphp.vulnweb.com"
+  
+jobs:
+  - type: "passiveScan"
+    parameters:
+      maxAlertsPerRule: 10
+  - type: "activeScan"
+    parameters:
+      maxRuleDurationInMins: 10
+  - type: "report"
+    parameters:
+      template: "traditional-html"
+      reportFile: "/zap/reports/zap-report.html"
